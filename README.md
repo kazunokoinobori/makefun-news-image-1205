@@ -28,3 +28,10 @@ Also today:
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=9exvxsv1&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
+
+## Revision (2026-12-05)
+
+Rewrote `main.ts` as small named validators (`pngSize`, `jpegSize`,
+`identify`, `die`) with the same behaviour: the image is still the
+same composed `entry.png`, only the checking code is clearer now. The
+validation rules are unchanged (PNG/JPEG magic, 1 MiB cap, 1024px cap).
